@@ -1,7 +1,7 @@
 [fmt]
-ignorePatterns = ["dist", ".astro", ".wrangler", "bun.lock"]
+ignorePatterns = ["dist", ".astro", ".wrangler", ".cloudflare", "bun.lock"]
 
 [lint]
 typeAware = true
 maxWarnings = 0
-ignorePatterns = ["dist", ".astro", ".wrangler", "public"]
+ignorePatterns = ["dist", ".astro", ".wrangler", ".cloudflare", "public"]

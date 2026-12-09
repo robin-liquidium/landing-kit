@@ -18,7 +18,9 @@ await cp(join(root, 'template'), destination, {
     !path
       .split(sep)
       .some((part) =>
-        ['node_modules', 'dist', '.astro', '.wrangler'].includes(part),
+        ['node_modules', 'dist', '.astro', '.wrangler', '.cloudflare'].includes(
+          part,
+        ),
       ),
 });
 
@@ -40,4 +42,4 @@ await writeFile(file, `${JSON.stringify(app, null, 2)}\n`);
 
 console.log(`Created ${destination}.
 Next: set the site in src/layouts/Site.astro, the colours in src/styles/site.css,
-the domain in wrangler.jsonc and astro.config.mjs, then bun install && bun run dev.`);
+the domain in cloudflare.config.ts and astro.config.mjs, then bun install && bun run dev.`);
